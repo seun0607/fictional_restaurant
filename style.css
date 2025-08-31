@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    width: 1500px auto;
+    display: flex;
+    justify-content: space-between;
+    background-color: #2E7D32;
+    padding: 20px 20px;
+    align-items: center;
+}
+
+.logo {
+    width: 160x;
+    height: 31px;
+    border-radius: 10px;
+}
+
+.logo-text {
+text-align: center;
+font-weight: 900;
+color: #F5F5DC;
+}
+
+.navbar-text {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-right: 10px;
+    text-decoration: none;
+    list-style-type: none;
+    
+}
+
+.txt {
+    text-decoration: none;
+    color: #F5F5DC;
+    font-size: 20px;
+}
+
+.hero {
+    background-image: url(https://thumbs.dreamstime.com/b/close-up-plate-food-shrimp-cranberries-onions-close-up-plate-food-featuring-shrimp-cranberries-344500668.jpg?w=768);  
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: cover; 
+        padding: 50px;
+        width: auto;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text {
+    text-align:center ;
+    color:#F5F5DC;
+    margin: 30px;
+    font-size: 100px;
+    opacity: 100%;
+}
+
+.btn {
+    text-decoration: none;
+    color:#F5F5DC;
+    border-radius: 5px;
+    padding: 20px 30px;
+    background-color: #2E7D32;
+    font-weight: bold;
+    text-align: center;
+    width: 300px;
+    margin: 30px 50px;
+}
+
+.btn:hover {
+    text-decoration: none;
+    color: #2E7D32;
+    background-color: #F5F5DC;
+}
+
+.menu-section {
+    margin: 50px 50px;
+}
+
+.menu-title {
+    color:  #F5F5DC;
+    margin: 20px 100px;
+    text-align: center;
+    background-color: #2E7D32;
+    padding: 20px 20px;
+    border-radius: 10px;
+
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 50px 0;
+}
+
+.menu-item {
+    background-color: whitesmoke;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu-img {
+    width: 300px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.menu-box {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+}
+
+.menu-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.menu-price a {
+    text-decoration: none;
+    background-color: #F5F5DC;
+    color: #2E7D32;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+.menu-price a:hover {
+    background-color: #2E7D32;
+    color: #F5F5DC;
+    font-weight: 900;
+}
+
+.about-section {
+    background-color: #F5F5DC;
+    padding: 20px;
+    border-radius: 30px;
+    margin: 40px 30px;  
+}
+
+.about {
+    display: grid;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    grid-template-columns: repeat(2, 1fr) 50px;
+    padding: 50px;
+}
+
+.about-box {
+    color: #2E7D32;
+    gap: 30px;
+    grid-template-rows: repeat(2, 1fr) 30px;
+}
+
+.about-img {
+    border-radius: 10px;
+    width: 300x;
+    height: 300px;
+}
+
+.contact-text {
+    text-align: center;
+    font-weight: 900;
+    margin-top: 50px;
+}
+
+.contact {
+    display: grid;
+    justify-content: space-between;
+}
+
+.contact-form {
+    background-color: #2E7D32;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 30px;
+    color: #F5F5DC;
+    padding: 50px 50px;
+    border-radius: 10px;
+    width: 1000px;
+    gap: 20px;
+}
+
+.form {
+    display: grid;
+    gap: 10px;
+    align-items: start;
+}
+
+#fname {
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    width: 800px;
+    font-weight: 900;
+}
+
+#email {
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    width: 800px;
+    font-weight: 900;
+}
+
+#message {
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    width: 800px;
+    font-weight: 900;
+    height: 200px;
+}
+
+#submit {
+    background-color: #2E7D32;
+    border-radius: 10px;
+    width: 100px;
+    padding: 10px;
+}
+
+#submit:hover {
+    color: #F5F5DC;
+    text-decoration: wavy;
+    font-weight: 900;
+}
+
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color:#2E7D32;
+    padding: 20px 20px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.fa {
+  font-size: 30px;
+  text-align: center;
+  text-decoration: none;
+  justify-content: space-between;
+  gap: 30px;
+  border-radius: 10px;
+}
+
+
+
+
+.fa-facebook {
+  background: blue;
+  color: white;
+  padding: 10px 10px;
+  width: 40px;
+}
+
+
+.fa-twitter {
+  background: skyblue;
+  color: white;
+  padding: 10px 10px;
+  width: 40px;
+}
+
